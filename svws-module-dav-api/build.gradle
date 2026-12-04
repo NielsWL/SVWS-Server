@@ -1,5 +1,5 @@
 configurations {
-    implementation.extendsFrom(crypto, database, jackson, validation, jetty, resteasy)
+    implementation.extendsFrom(crypto, database, jackson, validation, jetty, resteasy, swagger)
 }
 
 // add generated java files to sourceSets
